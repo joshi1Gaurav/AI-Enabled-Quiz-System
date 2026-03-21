@@ -6,7 +6,7 @@ document.getElementById('loginForm').addEventListener('submit', async (e) => {
     const errorDiv = document.getElementById('errorMessage');
     
     try {
-        const response = await fetch('http://localhost:8080/auth/login', {
+        const response = await fetch('https://ai-enabled-quiz-system-production.up.railway.app', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
