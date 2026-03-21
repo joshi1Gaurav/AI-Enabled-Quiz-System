@@ -12,18 +12,18 @@ A full-stack backend-focused application designed to generate, manage, and evalu
 *  **Secure Authentication & Authorization**
   JWT-based authentication with role-based access control (Admin/User).
 
-* 📊 **Performance Tracking Dashboard**
+*  **Performance Tracking Dashboard**
   Users can view quiz history, scores, and performance metrics.
 
-* ⚡ **Optimized Backend Performance**
+*  **Optimized Backend Performance**
   Designed with efficient database interaction and scalable architecture.
 
-* 🧩 **Modular Microservice-Inspired Design**
+*  **Modular Microservice-Inspired Design**
   Clean separation of concerns with RESTful APIs and service-layer architecture.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### 🔹 Backend
 
@@ -48,7 +48,7 @@ A full-stack backend-focused application designed to generate, manage, and evalu
 
 ---
 
-## 🧱 System Architecture
+##  System Architecture
 
 * REST-based client-server architecture
 * Secure authentication using JWT tokens
@@ -61,7 +61,7 @@ A full-stack backend-focused application designed to generate, manage, and evalu
 
 ---
 
-## 🔗 API Highlights
+##  API Highlights
 
 | Endpoint         | Description                    |
 | ---------------- | ------------------------------ |
@@ -73,7 +73,7 @@ A full-stack backend-focused application designed to generate, manage, and evalu
 
 ---
 
-## ⚙️ How to Run Locally
+##  How to Run Locally
 
 ```bash
 # Clone the repository
@@ -90,7 +90,7 @@ mvn spring-boot:run
 
 ---
 
-## 🔐 Environment Configuration
+##  Environment Configuration
 
 Update the following in `application.properties`:
 
@@ -104,15 +104,15 @@ jwt.secret=your_secret_key
 
 ---
 
-## 🚧 Current Status
+##  Current Status
 
 * ✅ Core backend features implemented
 * ✅ Authentication & quiz flow working
-* 🚀 Deployment in progress
+*  Deployment in progress
 
 ---
 
-## 📌 Roadmap (Upcoming Improvements)
+##  Roadmap (Upcoming Improvements)
 
 * [ ] Deploy full-stack application (Render + Netlify)
 * [ ] Integrate Redis caching for performance optimization
@@ -123,7 +123,7 @@ jwt.secret=your_secret_key
 
 ---
 
-## 🧠 Key Learnings
+##  Key Learnings
 
 * Designing secure REST APIs using Spring Security & JWT
 * Integrating external AI APIs into backend systems
@@ -132,13 +132,13 @@ jwt.secret=your_secret_key
 
 ---
 
-## 🔗 Live Demo
+##  Live Demo
 
 🚀 Coming Soon (Deployment in progress)
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Gaurav Joshi**
 Backend Developer | Java & Spring Boot Enthusiast
