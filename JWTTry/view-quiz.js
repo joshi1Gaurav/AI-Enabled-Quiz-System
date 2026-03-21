@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     quizTitle.textContent = `${subject} Quiz`;
 
     try {
-        const response = await fetch(`http://localhost:8080/admin/${subject}`, {
+        const response = await fetch(`https://ai-enabled-quiz-system-production.up.railway.app/admin/${subject}`, {
             method: 'GET',
             headers: {
                 'Authorization': `Bearer ${token}`

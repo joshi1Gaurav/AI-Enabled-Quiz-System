@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const loadingMessage = document.getElementById('loading-message');
 
     try {
-        const response = await fetch('http://localhost:8080/user/allquiz', {
+        const response = await fetch('https://ai-enabled-quiz-system-production.up.railway.app/user/allquiz', {
             method: 'GET',
             headers: {
                 'Authorization': `Bearer ${token}`

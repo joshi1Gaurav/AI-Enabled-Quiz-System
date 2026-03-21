@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const loadingMessage = document.getElementById('loading-message');
 
     try {
-        const response = await fetch('http://localhost:8080/admin/allquiz', {
+        const response = await fetch('https://ai-enabled-quiz-system-production.up.railway.app/admin/allquiz', {
             method: 'GET',
             headers: { 'Authorization': `Bearer ${token}` }
         });
@@ -58,7 +58,7 @@ async function deleteQuiz(subject) {
 
     const token = localStorage.getItem('token');
     try {
-        const response = await fetch(`http://localhost:8080/admin/quiz/${subject}`, {
+        const response = await fetch(`https://ai-enabled-quiz-system-production.up.railway.app/admin/quiz/${subject}`, {
             method: 'DELETE',
             headers: { 'Authorization': `Bearer ${token}` }
         });

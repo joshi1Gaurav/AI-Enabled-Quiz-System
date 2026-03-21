@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         try {
             // Updated endpoint to get JSON preview without saving to DB yet
-            const response = await fetch(`http://localhost:8080/admin/ai/preview?subject=${encodeURIComponent(subject)}&count=${count}`, {
+            const response = await fetch(`https://ai-enabled-quiz-system-production.up.railway.app/admin/ai/preview?subject=${encodeURIComponent(subject)}&count=${count}`, {
                 method: 'GET',
                 headers: { 'Authorization': `Bearer ${token}` }
             });
@@ -103,7 +103,7 @@ function renderPreview(questions, subject) {
             questionsPayload.push({ questionText, options, correctAnswer });
         });
 
-        const response = await fetch(`http://localhost:8080/admin/${subject}/add`, {
+        const response = await fetch(`https://ai-enabled-quiz-system-production.up.railway.app/admin/${subject}/add`, {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',

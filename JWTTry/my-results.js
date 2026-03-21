@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     try {
         // Your backend returns all users from this endpoint.
         // We will find the current user from this list.
-        const response = await fetch('http://localhost:8080/auth/all', {
+        const response = await fetch('https://ai-enabled-quiz-system-production.up.railway.app/auth/all', {
             method: 'GET',
             headers: {
                 'Authorization': `Bearer ${token}`

@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     const fetchQuiz = async () => {
         try {
-            const response = await fetch(`http://localhost:8080/user/${subject}`, {
+            const response = await fetch(`https://ai-enabled-quiz-system-production.up.railway.app/user/${subject}`, {
                 headers: { 'Authorization': `Bearer ${token}` }
             });
 
@@ -93,7 +93,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         quizContent.innerHTML = '';
 
         try {
-            const response = await fetch(`http://localhost:8080/user/${subject}/submit`, {
+            const response = await fetch(`https://ai-enabled-quiz-system-production.up.railway.app/user/${subject}/submit`, {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
