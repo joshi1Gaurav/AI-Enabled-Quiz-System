@@ -7,7 +7,7 @@ document.getElementById('registerForm').addEventListener('submit', async (e) => 
     const messageDiv = document.getElementById('message');
 
     try {
-        const response = await fetch('http://localhost:8080/auth/register', {
+        const response = await fetch('https://ai-enabled-quiz-system-production.up.railway.app', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ userName: username, password: password, role: 'USER' })
