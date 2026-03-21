@@ -1,0 +1,161 @@
+.form-container {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 2.5rem;
+}
+
+.form-container h3 {
+    font-weight: 600;
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.75rem;
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 500;
+}
+
+.form-group input[type="text"] {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+}
+
+.form-group input[type="text"]:focus {
+    outline: none;
+    border-color: #21808d;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.question-card {
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.options-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.option-group {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.option-group input[type="radio"] {
+    accent-color: #21808d;
+    width: 18px;
+    height: 18px;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2rem;
+    gap: 1rem;
+}
+
+.action-btn, .submit-btn {
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.action-btn {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+}
+
+.action-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.submit-btn {
+    background-color: #21808d;
+    color: white;
+}
+
+.submit-btn:hover {
+    background-color: #29a1b1;
+}
+
+#response-message {
+    margin-top: 1.5rem;
+    text-align: center;
+    font-weight: 500;
+}
+.option-input {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    color: white;
+    font-size: 0.9rem; /* Slightly smaller font for options */
+    transition: all 0.2s ease;
+}
+
+.option-input:focus {
+    outline: none;
+    border-color: #21808d;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+
+/* File: JWTTry/create-quiz.css */
+
+/* File: JWTTry/create-quiz.css */
+
+.q-text {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+    font-family: inherit; 
+    line-height: 1.5;     
+    
+    /* Forces the text to move to the next line */
+    white-space: pre-wrap;       /* Preserves whitespace but wraps naturally */
+    overflow-wrap: break-word;   /* Breaks long strings (like formulas) if needed */
+    word-wrap: break-word;
+    
+    /* UI Adjustments */
+    resize: vertical;            /* Allows you to expand the height manually */
+    min-height: 80px;
+    display: block;
+}
+
+.q-text:focus {
+    outline: none;
+    border-color: #21808d;
+    background: rgba(0, 0, 0, 0.3);
+}

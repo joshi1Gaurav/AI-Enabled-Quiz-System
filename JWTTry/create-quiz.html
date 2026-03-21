@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Create New Quiz</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="create-quiz.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 12 3-3 4 4 5-5"/><path d="M7 17h12"/></svg>
+            <h2>Create Quiz</h2>
+        </div>
+        <div class="nav-actions">
+            <a href="dashboard.html" class="logout-btn-icon">
+                <span>Back to Dashboard</span>
+            </a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="form-container">
+            <h3>New Quiz Details</h3>
+            <form id="create-quiz-form">
+                <div class="form-group">
+                    <label for="quiz-subject">Quiz Subject</label>
+                    <input type="text" id="quiz-subject" placeholder="e.g., Java, History, Science" required>
+                </div>
+                
+                <div id="questions-container">
+                    </div>
+
+                <div class="form-actions">
+                    <button type="button" class="action-btn" id="add-question-btn">Add Question</button>
+                    <button type="submit" class="submit-btn">Publish Quiz</button>
+                </div>
+            </form>
+            <p id="response-message"></p>
+        </div>
+    </main>
+
+    <script src="create-quiz.js"></script>
+</body>
+</html>

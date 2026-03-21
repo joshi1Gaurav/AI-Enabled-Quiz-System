@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Results</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="my-results.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <h2>My Results</h2>
+        </div>
+        <div class="nav-actions">
+            <a href="dashboard.html" class="logout-btn-icon">
+                <span>Back to Dashboard</span>
+            </a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="results-container">
+            <h3>Your Quiz History</h3>
+            <div id="results-list" class="results-grid">
+                </div>
+            <p id="loading-message">Loading your results...</p>
+        </div>
+    </main>
+
+    <script src="my-results.js"></script>
+</body>
+</html>

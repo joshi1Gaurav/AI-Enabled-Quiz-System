@@ -1,0 +1,46 @@
+#quiz-details-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.view-question-card {
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 1.5rem;
+}
+
+.view-question-card h4 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+.view-options-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.view-option {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 0.8rem 1rem;
+    border-radius: 8px;
+    border: 1px solid transparent;
+}
+
+.view-option.correct {
+    border-color: #21808d;
+    color: #a7dce4;
+    font-weight: 600;
+}
+
+#view-loading-message {
+    text-align: center;
+    margin-top: 2rem;
+    color: rgba(255, 255, 255, 0.7);
+}
